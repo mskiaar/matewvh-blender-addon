@@ -1,6 +1,6 @@
 # Follow IG @matewvh — Free Blender Addon (4.2 – 5.3)
 
-Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **All Texture Auto**, **Auto Rigging Pro (35 Tulang)**, **17 Pose Foto Model**, **12 Animasi Mixamo & Dance (+ Import Mixamo `.fbx`/`.bvh`)**, **8 Auto Cam Video Sinematik (Speed-Ramp Viral)**, **9 Preset Lighting Studio**, dan **Auto-Update 1-Klik**.
+Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **Pembersih Alpha IMVU 1-Klik + UV6**, **All Texture Auto + Pori Kulit Halus Auto-Skala & Slider Live**, **Auto Rigging Pro (35 Tulang)**, **17 Pose Foto Model**, **12 Animasi Mixamo & Dance (+ Import Mixamo `.fbx`/`.bvh`)**, **10 Auto Cam Video Sinematik (Speed-Ramp & Hyperlapse BMW)**, **9 Preset Lighting Studio**, dan **Auto-Update 1-Klik**.
 
 > **Syarat Gratis:** Wajib Follow Instagram **[@matewvh](https://www.instagram.com/matewvh/)**
 
@@ -9,10 +9,11 @@ Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **All Texture
 ---
 
 ## Download Langsung
-- **[Download matewvh.zip (v1.6.3 Terbaru)](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)** *(cukup 1 file `.zip` ini saja)*
+- **[Download matewvh.zip (v1.6.4 Terbaru)](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)** *(cukup 1 file `.zip` ini saja)*
 
-## Fitur Utama (v1.6.3)
-- **All Texture (Auto) + Manual (Kulit, Kain, Rambut):** Cukup Select All (`A`) semua objek avatar lalu klik **`All Texture (Auto)`** — otomatis mendeteksi Kulit, Kain, dan Rambut (serta melewati mata/logam/cincin) tanpa mengubah warna asli, plus tombol **Hapus Tekstur** bersih.
+## Fitur Utama (v1.6.4)
+- **Pembersih Alpha IMVU 1-Klik + Fix UV6:** Langsung sambungkan alpha rambut/bulu mata/alis yang terlepas, bersihkan masker hitam/ungu penutup wajah, rapikan mata bening (aman untuk baju hitam!), sembunyikan duplikat mesh overlay Ninja Ripper, aktifkan Shade Smooth & rapikan `uv_6` (viewport + render).
+- **All Texture (Auto) + Pori Kulit Halus Auto-Skala & Slider LIVE:** Otomatis mendeteksi Kulit (termasuk kulit pucat/porcelain maupun gelap), Kain, dan Rambut tanpa mengubah warna asli. Kini dilengkapi **Auto-Skala Pintar** (anti pori kebesaran di avatar kecil/besar/belum Apply Scale) + slider **Ukuran Pori** & **Kekuatan** yang **LIVE** langsung berubah di viewport!
 - **Auto Rigging Pro 35 Tulang (T-Pose & A-Pose):** Otomatis menyesuaikan avatar tinggi, normal, maupun mini/chibi. Dilengkapi **IK Kaki**, **Mirror X**, slider **Tekuk Jari Kiri/Kanan** anti-tembus, dan kunci bobot aksesori/cincin.
 - **17 Pose Foto Model + Cycle Cepat:** Vogue High, Lookback Over-Shoulder, Street Squat, Cool Lean, Hair Touch, Chin PFP, Cross Leg, Kneel Fashion, Dramatic Arch, dan lainnya + tombol **Prev / Next / Acak / Reset**.
 - **12 Animasi Mixamo & Dance + Import Mixamo:** Idle Breathe, Catwalk, Run, Wave, Boxing, Hip-Hop, Shuffle, TikTok, Party, Latin, Robot, Idol Spin + **1-Klik Import Mixamo `.fbx`/`.bvh`** auto-retarget langsung ke avatar!
@@ -28,5 +29,5 @@ Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **All Texture
 5. Tekan **`N`** di 3D Viewport -> buka tab **`Follow IG matewvh`**, klik buka & follow IG **[@matewvh](https://www.instagram.com/matewvh/)**, masukkan username IG kamu, lalu klik buka addon!
 
 ## Cara Update dari Versi Lama
-- **Dari v1.2.0 – v1.5.0:** Buka tab **`Follow IG matewvh`** -> klik tombol versi (misal `v1.3.0`) -> klik **`Update ke v1.6.0`** -> tutup & buka lagi Blender.
+- **Dari v1.2.0 – v1.6.3:** Buka tab **`Follow IG matewvh`** -> klik tombol versi (misal `v1.6.3`) -> klik **`Update ke v1.6.4`** -> tutup & buka lagi Blender.
 - **Kalau gagal update (atau dari versi sangat lama):** Download langsung **[matewvh.zip](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)**, matikan/remove addon lama di Preferences, install ulang `.zip` baru, lalu restart Blender.
