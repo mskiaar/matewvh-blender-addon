@@ -1,9 +1,9 @@
 {
   "version": "1.6.4",
-  "changelog": "Pembersih Alpha IMVU 1-Klik + UV6, Upgrade Pori Kulit Halus Auto-Skala (anti pori raksasa di segala ukuran avatar) + Slider LIVE Ukuran Pori & Kekuatan, deteksi kulit pucat/porcelain, serta Lighting & Kamera adaptif anti lantai!",
+  "changelog": "Pembersih Alpha IMVU 1-Klik + Pori Kulit Halus Auto-Skala & Slider LIVE Ukuran Pori/Kekuatan, deteksi kulit pucat, plus Lighting & Kamera adaptif!",
   "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/main/matewvh.py",
   "zip_url": "https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip",
-  "notice": "Update v1.6.4 LIVE! Pembersih Alpha IMVU 1-Klik + Pori Kulit Halus Auto-Skala & Slider LIVE (tinggal geser Ukuran Pori & Kekuatan!). Klik Update sekarang!",
+  "notice": "v1.6.4 LIVE! Pembersih Alpha IMVU + Pori Kulit Halus & Slider LIVE Ukuran Pori. Klik Update sekarang!",
   "notice_id": "v164_pori_live_alpha",
   "notice_url": "https://www.instagram.com/matewvh/",
   "notice_btn": "Follow & Tutorial @matewvh"
