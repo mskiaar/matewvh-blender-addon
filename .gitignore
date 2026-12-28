@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.tmp
+Preview_IG/_*
+Promo_Mobil_Matewvh/
+Promo_BMW_Matewvh/
+Contoh_Grafhik/
+grafhik.py
+grafhik.zip
+Preview_IG/Preview_*.jpg
+Preview_IG/Preview_*.png
+Preview_IG/Preview_*.mp4
