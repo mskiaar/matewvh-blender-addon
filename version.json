@@ -1,10 +1,10 @@
 {
-  "version": "1.6.7",
-  "changelog": "Fix tulang punggung lurus anatomis (bebas bengkok/zigzag rambut & dada) + fitur Select Collection, tombol Join Mesh (1 Armature + 1 Mesh kayak Mixamo), & tombol 2-View (Front + Left)!",
-  "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/e77c7c8/matewvh.py",
+  "version": "1.6.8",
+  "changelog": "Fix posisi tulang kaki 100% pas di paha/lutut/betis/sepatu (termasuk A-Stance & boots IMVU) + IK Kaki default OFF agar paha/betis/kaki langsung bebas diputar pakai R di Pose Mode kayak Mixamo!",
+  "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/774b6f8/matewvh.py",
   "zip_url": "https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip",
-  "notice": "v1.6.7 LIVE! Fix tulang punggung lurus + Select Collection, Join Mesh & 2-View Front/Left. Update!",
-  "notice_id": "v167_spine_join_2view",
+  "notice": "v1.6.8 LIVE! Fix tulang kaki pas di paha/betis/sepatu & bebas putar (R) kayak Mixamo. Klik Update!",
+  "notice_id": "v168_leg_fit_fk_mixamo",
   "notice_url": "https://www.instagram.com/matewvh/",
   "notice_btn": "Follow & Tutorial @matewvh"
 }
