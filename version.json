@@ -1,10 +1,10 @@
 {
-  "version": "1.6.5",
-  "changelog": "Upgrade Auto Rig Pro: Auto-Deteksi Hadap 360° (anti kebalik gaun/boots), Fix T-Pose tangan meleset, 17 Pose & 12 Animasi 2-Bone IK mulus + Mixamo fix!",
-  "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/a209311/matewvh.py",
+  "version": "1.6.6",
+  "changelog": "Auto Rig Pro kini AUTO-NYATU ke semua mesh avatar (Object Mode geser/putar/skala ikut semua kayak Mixamo, 0 double-transform!) + Auto Hadap 360° & 17 Pose/12 Animasi IK!",
+  "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/9154558/matewvh.py",
   "zip_url": "https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip",
-  "notice": "v1.6.5 LIVE! Upgrade Auto Rig 360° + 17 Pose & Animasi IK. Klik Update! Rig: select A / Alt+A.",
-  "notice_id": "v165_rigging_360_ik",
+  "notice": "v1.6.6 LIVE! Auto Rig kini otomatis nyatu ke mesh (Object Mode ikut gerak kayak Mixamo). Klik Update!",
+  "notice_id": "v166_autorig_auto_parent",
   "notice_url": "https://www.instagram.com/matewvh/",
   "notice_btn": "Follow & Tutorial @matewvh"
 }
