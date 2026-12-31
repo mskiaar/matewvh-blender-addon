@@ -9,13 +9,13 @@ Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **Pembersih A
 ---
 
 ## Download Langsung
-- **[Download matewvh.zip (v1.6.7 Terbaru)](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)** *(cukup 1 file `.zip` ini saja)*
+- **[Download matewvh.zip (v1.6.8 Terbaru)](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)** *(cukup 1 file `.zip` ini saja)*
 
-## Fitur Utama (v1.6.7)
+## Fitur Utama (v1.6.8)
 - **Pembersih Alpha IMVU 1-Klik + Fix UV6:** Langsung sambungkan alpha rambut/bulu mata/alis yang terlepas, bersihkan masker hitam/ungu penutup wajah, rapikan mata bening (aman untuk baju hitam!), sembunyikan duplikat mesh overlay Ninja Ripper, aktifkan Shade Smooth & rapikan `uv_6` (viewport + render).
 - **All Texture (Auto) + Pori Kulit Halus Auto-Skala & Slider LIVE:** Otomatis mendeteksi Kulit (termasuk kulit pucat/porcelain maupun gelap), Kain, dan Rambut tanpa mengubah warna asli. Kini dilengkapi **Auto-Skala Pintar** (anti pori kebesaran di avatar kecil/besar/belum Apply Scale) + slider **Ukuran Pori** & **Kekuatan** yang **LIVE** langsung berubah di viewport!
 - **Auto Rigging Pro 35 Tulang (Tulang Punggung Lurus Anti-Bengkok + Select Collection + Join Mesh + 2-View Front/Left + Hadap 360°):**
-  - **Tulang Punggung Lurus Anatomis:** Bebas bengkok/zigzag walau avatar punya rambut panjang tebal di punggung atau dada besar.
+  - **Tulang Punggung & Kaki Presisi + Bebas Putar (`R`) Kayak Mixamo:** Tulang punggung lurus anatomis (anti bengkok rambut/dada), tulang kaki pas tepat di poros paha/lutut/betis/sepatu (mendukung A-Stance lebar, boots RGBA IMVU, maupun gaun panjang), dan mode default **FK** agar paha/betis/kaki langsung bisa diputar pakai `R` di Pose Mode (dengan toggle **`IK Kaki`** 1-klik saat butuh kaki ngunci lantai!).
   - **Select Collection + 2-View (Front + Left):** Pilih folder/collection avatar 1-klik & belah viewport jadi **2 layar (Front + Left View)** sebelum Auto Rig.
   - **Button `Join Mesh` (Gabung ke Rig):** Gabungkan semua mesh avatar (mis. 71 mesh IMVU) jadi **1 objek bersih** (UV map & semua material 100% utuh) dan langsung menyatu di dalam `MVH_Avatar_Rig` seperti Mixamo (geser/putar/skala di Object Mode ikut semua, 0 double-transform di Pose Mode!).
   - Auto-deteksi arah hadap **360°** (aman gaun panjang & boots lebar), tombol **`Balik 180°`**, **IK Kaki & 2-Bone Arm IK**, **Mirror X**, slider **Tekuk Jari**, dan kunci aksesori/cincin.
@@ -33,5 +33,5 @@ Addon all-in-one ringan & gratis untuk **Blender 4.2 – 5.3** — **Pembersih A
 5. Tekan **`N`** di 3D Viewport -> buka tab **`Follow IG matewvh`**, klik buka & follow IG **[@matewvh](https://www.instagram.com/matewvh/)**, masukkan username IG kamu, lalu klik buka addon!
 
 ## Cara Update dari Versi Lama
-- **Dari v1.2.0 – v1.6.6:** Buka tab **`Follow IG matewvh`** -> klik tombol versi (misal `v1.6.6`) -> klik **`Update ke v1.6.7`** -> tutup & buka lagi Blender.
+- **Dari v1.2.0 – v1.6.7:** Buka tab **`Follow IG matewvh`** -> klik tombol versi (misal `v1.6.7`) -> klik **`Update ke v1.6.8`** -> tutup & buka lagi Blender.
 - **Kalau gagal update (atau dari versi sangat lama):** Download langsung **[matewvh.zip](https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip)**, matikan/remove addon lama di Preferences, install ulang `.zip` baru, lalu restart Blender.
