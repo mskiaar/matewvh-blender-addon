@@ -1,10 +1,10 @@
 {
-  "version": "1.6.4",
-  "changelog": "Fix Auto Rig tangan meleset di T-Pose + Pembersih Alpha IMVU 1-Klik, Pori Kulit Halus & Slider LIVE, plus Lighting & Kamera adaptif!",
+  "version": "1.6.5",
+  "changelog": "Upgrade Auto Rig Pro: Auto-Deteksi Hadap 360° (anti kebalik gaun/boots), Fix T-Pose tangan meleset, 17 Pose & 12 Animasi 2-Bone IK mulus + Mixamo fix!",
   "py_url": "https://raw.githubusercontent.com/mskiaar/matewvh-blender-addon/main/matewvh.py",
   "zip_url": "https://github.com/mskiaar/matewvh-blender-addon/raw/main/matewvh.zip",
-  "notice": "Wajib Update v1.6.4 (Fix Auto Rig)! Select semua mesh (A) atau Alt+A sebelum klik Auto Rig.",
-  "notice_id": "v164_update_autorig_tips",
+  "notice": "v1.6.5 LIVE! Upgrade Auto Rig 360° + 17 Pose & Animasi IK. Klik Update! Rig: select A / Alt+A.",
+  "notice_id": "v165_rigging_360_ik",
   "notice_url": "https://www.instagram.com/matewvh/",
   "notice_btn": "Follow & Tutorial @matewvh"
 }
